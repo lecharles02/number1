@@ -1,0 +1,2913 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ana Beatriz - Massoterapeuta em Niterói</title>
+    <meta name="description"
+        content="Massoterapeuta profissional em Niterói com 10 anos de experiência. Massagens terapêuticas e relaxantes.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="https://placehold.co/32x32/7C3AED/FFFFFF?text=AB" sizes="32x32">
+
+    <!-- Preload da imagem hero para carregamento mais rápido -->
+    <link rel="preload" href="https://placehold.co/448x512/E9D5FF/311B92?text=Ana+Beatriz" as="image" type="image/webp">
+
+    <style>
+        /* Tailwind CSS Essencial - Mantendo Visual Original */
+        /* Reset e Base */
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        html,
+        body {
+            overflow-x: hidden !important;
+        }
+
+        nav .flex {
+            flex-wrap: nowrap;
+        }
+
+        /* Container System */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Grid System */
+        .grid {
+            display: grid;
+            gap: 1rem;
+        }
+
+        .grid-cols-1 {
+            grid-template-columns: repeat(1, 1fr);
+        }
+
+        .grid-cols-2 {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .grid-cols-3 {
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        @media (min-width: 768px) {
+            .md\:grid-cols-2 {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .md\:grid-cols-3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .lg\:grid-cols-3 {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* Flexbox */
+        .flex {
+            display: flex;
+        }
+
+        .flex-col {
+            flex-direction: column;
+        }
+
+        .flex-shrink-0 {
+            flex-shrink: 0;
+        }
+
+        .items-start {
+            align-items: flex-start;
+        }
+
+        .items-center {
+            align-items: center;
+        }
+
+        .items-end {
+            align-items: flex-end;
+        }
+
+        .justify-start {
+            justify-content: flex-start;
+        }
+
+        .justify-center {
+            justify-content: center;
+        }
+
+        .justify-between {
+            justify-content: space-between;
+        }
+
+        .space-x-3>*+* {
+            margin-left: 0.75rem;
+        }
+
+        .space-x-4>*+* {
+            margin-left: 1rem;
+        }
+
+        .space-x-8>*+* {
+            margin-left: 2rem;
+        }
+
+        .space-y-2>*+* {
+            margin-top: 0.5rem;
+        }
+
+        .space-y-3>*+* {
+            margin-top: 0.75rem;
+        }
+
+        .space-y-4>*+* {
+            margin-top: 1rem;
+        }
+
+        .space-y-6>*+* {
+            margin-top: 1.5rem;
+        }
+
+        /* Positioning */
+        .fixed {
+            position: fixed;
+        }
+
+        .relative {
+            position: relative;
+        }
+
+        .absolute {
+            position: absolute;
+        }
+
+        .top-0 {
+            top: 0;
+        }
+
+        .inset-0 {
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+        }
+
+        .z-50 {
+            z-index: 50;
+        }
+
+        /* Sizing */
+        .w-full {
+            width: 100%;
+        }
+
+        .w-8 {
+            width: 2rem;
+        }
+
+        .w-10 {
+            width: 2.5rem;
+        }
+        
+        .w-1 {
+            width: 0.25rem;
+        }
+
+        .w-6 {
+            width: 1.5rem;
+        }
+
+        .w-5 {
+            width: 1.25rem;
+        }
+
+        .w-4 {
+            width: 1rem;
+        }
+
+        .w-80 {
+            width: 20rem;
+        }
+
+        .w-96 {
+            width: 24rem;
+        }
+
+        .h-8 {
+            height: 2rem;
+        }
+
+        .h-10 {
+            height: 2.5rem;
+        }
+
+        .h-6 {
+            height: 1.5rem;
+        }
+
+        .h-5 {
+            height: 1.25rem;
+        }
+
+        .h-4 {
+            height: 1rem;
+        }
+
+        .h-80 {
+            height: 20rem;
+        }
+
+        .h-96 {
+            height: 24rem;
+        }
+
+        .min-h-screen {
+            min-height: 100vh;
+        }
+
+        .min-h-\[80vh\] {
+            min-height: 80vh;
+        }
+
+        /* Responsive Sizing */
+        @media (min-width: 640px) {
+            .sm\:flex-row {
+                flex-direction: row;
+            }
+        }
+
+        /* Positioning */
+        .bottom-6 {
+            bottom: 1.5rem;
+        }
+
+        .right-6 {
+            right: 1.5rem;
+        }
+
+        @media (min-width: 768px) {
+            .md\:w-\[28rem\] {
+                width: 28rem;
+            }
+
+            .md\:h-\[32rem\] {
+                height: 32rem;
+            }
+
+            .md\:w-\[32rem\] {
+                width: 32rem;
+            }
+        }
+
+        /* Spacing */
+        .p-3 {
+            padding: 0.75rem;
+        }
+
+        .p-4 {
+            padding: 1rem;
+        }
+
+        .p-5 {
+            padding: 1.25rem;
+        }
+
+        .p-6 {
+            padding: 1.5rem;
+        }
+
+        .p-8 {
+            padding: 2rem;
+        }
+
+        .px-4 {
+            padding-left: 1rem;
+            padding-right: 1rem;
+        }
+
+        .px-8 {
+            padding-left: 2rem;
+            padding-right: 2rem;
+        }
+
+        .px-10 {
+            padding-left: 2.5rem;
+            padding-right: 2.5rem;
+        }
+
+        .py-4 {
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+
+        .py-6 {
+            padding-top: 1.5rem;
+            padding-bottom: 1.5rem;
+        }
+
+        .py-12 {
+            padding-top: 3rem;
+            padding-bottom: 3rem;
+        }
+
+        .py-16 {
+            padding-top: 4rem;
+            padding-bottom: 4rem;
+        }
+
+        .py-20 {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+
+        .pt-6 {
+            padding-top: 1.5rem;
+        }
+
+        .pt-8 {
+            padding-top: 2rem;
+        }
+
+        .pt-20 {
+            padding-top: 5rem;
+        }
+
+        .pb-6 {
+            padding-bottom: 1.5rem;
+        }
+
+        .pb-20 {
+            padding-bottom: 5rem;
+        }
+
+        .pl-4 {
+            padding-left: 1rem;
+        }
+
+        .mb-2 {
+            margin-bottom: 0.5rem;
+        }
+
+        .mb-3 {
+            margin-bottom: 0.75rem;
+        }
+
+        .mb-4 {
+            margin-bottom: 1rem;
+        }
+
+        .mb-6 {
+            margin-bottom: 1.5rem;
+        }
+
+        .mb-8 {
+            margin-bottom: 2rem;
+        }
+
+        .mb-16 {
+            margin-bottom: 4rem;
+        }
+
+        .mr-2 {
+            margin-right: 0.5rem;
+        }
+
+        .mr-3 {
+            margin-right: 0.75rem;
+        }
+
+        .mt-0\.5 {
+            margin-top: 0.125rem;
+        }
+
+        .mt-2 {
+            margin-top: 0.5rem;
+        }
+
+        .mt-3 {
+            margin-top: 0.75rem;
+        }
+
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Typography */
+        .text-xs {
+            font-size: 0.75rem;
+        }
+
+        .text-sm {
+            font-size: 0.875rem;
+        }
+
+        .text-lg {
+            font-size: 1.125rem;
+        }
+
+        .text-xl {
+            font-size: 1.25rem;
+        }
+
+        .text-2xl {
+            font-size: 1.5rem;
+        }
+
+        .text-3xl {
+            font-size: 1.875rem;
+        }
+
+        .text-4xl {
+            font-size: 2.25rem;
+        }
+
+        .text-5xl {
+            font-size: 3rem;
+        }
+
+        .text-6xl {
+            font-size: 3.75rem;
+        }
+
+        @media (min-width: 768px) {
+            .md\:text-3xl {
+                font-size: 1.875rem;
+            }
+
+            .md\:text-6xl {
+                font-size: 3.75rem;
+            }
+
+            .md\:text-7xl {
+                font-size: 4.5rem;
+            }
+
+            .md\:text-left {
+                text-align: left;
+            }
+
+            .md\:justify-start {
+                justify-content: flex-start;
+            }
+
+            .md\:col-span-2 {
+                grid-column: span 2 / span 2;
+            }
+
+            .md\:mx-0 {
+                margin-left: 0;
+                margin-right: 0;
+            }
+        }
+
+        .font-medium {
+            font-weight: 500;
+        }
+
+        .font-semibold {
+            font-weight: 600;
+        }
+
+        .font-bold {
+            font-weight: 700;
+        }
+
+        .font-light {
+            font-weight: 300;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .text-left {
+            text-align: left;
+        }
+
+        .uppercase {
+            text-transform: uppercase;
+        }
+
+        .italic {
+            font-style: italic;
+        }
+
+        .leading-relaxed {
+            line-height: 1.625;
+        }
+
+        .leading-tight {
+            line-height: 1.25;
+        }
+
+        .tracking-wide {
+            letter-spacing: 0.025em;
+        }
+
+        .no-underline {
+            text-decoration: none;
+        }
+
+        /* Colors - NOVA PALETA "ROXO CLEAN" */
+        .text-white {
+            color: #ffffff;
+        }
+
+        /* Estilo para o menu de navegação */
+        nav a {
+            color: white !important;
+        }
+
+        .text-gray-200 {
+            color: #e5e7eb;
+        }
+
+        .text-gray-300 {
+            color: #d1d5db;
+        }
+
+        .text-gray-400 {
+            color: #9ca3af;
+        }
+
+        .text-gray-500 {
+            color: #6b7280;
+        }
+
+        .text-purple-100 {
+            color: #D1C4E9;
+        }
+
+        /* Roxo Mais Claro */
+        .text-purple-200 {
+            color: #A885ED;
+        }
+
+        /* Roxo Claro */
+        .text-purple-300 {
+            color: #7C3AED;
+        }
+
+        /* Roxo Principal */
+        .text-purple-400 {
+            color: #5E35B1;
+        }
+
+        /* Roxo Escuro */
+        .text-yellow-300 {
+            color: #fde047;
+        }
+
+        .text-yellow-400 {
+            color: #fbbf24;
+        }
+
+        .text-green-300 {
+            color: #86efac;
+        }
+
+        .text-green-400 {
+            color: #4ade80;
+        }
+
+        .text-green-500 {
+            color: #22c55e;
+        }
+
+        .text-pink-400 {
+            color: #D1C4E9;
+        }
+
+        /* Substituído */
+        .text-red-300 {
+            color: #fca5a5;
+        }
+
+        .text-blue-light {
+            color: #a5c4ff;
+        }
+
+        /* Fill colors para ícones */
+        .fill-yellow-400 {
+            fill: #fbbf24;
+        }
+
+        /* Backgrounds - NOVA PALETA "ROXO CLEAN" */
+        .bg-black {
+            background-color: #000000;
+        }
+
+        .bg-white {
+            background-color: #ffffff;
+        }
+
+        .bg-black\/20 {
+            background-color: rgba(0, 0, 0, 0.2);
+        }
+
+        .bg-black\/30 {
+            background-color: rgba(0, 0, 0, 0.3);
+        }
+
+        .bg-black\/50 {
+            background-color: rgba(0, 0, 0, 0.5);
+        }
+
+        .bg-black\/80 {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+
+        .bg-white\/5 {
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+
+        .bg-white\/10 {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .bg-green-500 {
+            background-color: #22c55e;
+        }
+
+        .bg-green-600 {
+            background-color: #16a34a;
+        }
+
+        .bg-purple-400 {
+            background-color: #7C3AED;
+        }
+
+        /* Roxo Principal */
+        .bg-dark-blue {
+            background-color: #1b212d;
+        }
+
+        .bg-dark-blue-hover {
+            background-color: #232a38;
+        }
+
+        .bg-purple-500\/20 {
+            background-color: rgba(124, 58, 237, 0.2);
+        }
+
+        /* Roxo Principal com transparência */
+        .bg-gray-800 {
+            background-color: #1f2937;
+        }
+
+        .bg-gray-900 {
+            background-color: #111827;
+        }
+
+        .bg-gray-750 {
+            background-color: #374151;
+        }
+
+        /* Gradients - NOVA PALETA "ROXO CLEAN" */
+        .bg-gradient-to-br {
+            background-image: linear-gradient(to bottom right, var(--tw-gradient-stops));
+        }
+
+        .bg-gradient-to-r {
+            background-image: linear-gradient(to right, var(--tw-gradient-stops));
+        }
+
+        .bg-gradient-to-t {
+            background-image: linear-gradient(to top, var(--tw-gradient-stops));
+        }
+
+        .from-purple-900 {
+            --tw-gradient-from: #311B92;
+            --tw-gradient-to: rgba(49, 27, 146, 0);
+            --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        }
+
+        .via-gray-900 {
+            --tw-gradient-to: rgba(17, 24, 39, 0);
+            --tw-gradient-stops: var(--tw-gradient-from), #111827, var(--tw-gradient-to);
+        }
+
+        .to-black {
+            --tw-gradient-to: #000000;
+        }
+
+        .from-purple-600 {
+            --tw-gradient-from: #7C3AED;
+            --tw-gradient-to: rgba(124, 58, 237, 0);
+            --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        }
+
+        .to-pink-600 {
+            --tw-gradient-to: #A885ED;
+        }
+
+        /* Roxo Claro */
+        .from-purple-700 {
+            --tw-gradient-from: #5E35B1;
+            --tw-gradient-to: rgba(94, 53, 177, 0);
+            --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        }
+
+        .to-pink-700 {
+            --tw-gradient-to: #7C3AED;
+        }
+
+        /* Roxo Principal */
+        .from-pink-600 {
+            --tw-gradient-from: #A885ED;
+            --tw-gradient-to: rgba(168, 133, 237, 0);
+            --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        }
+
+        .to-purple-600 {
+            --tw-gradient-to: #7C3AED;
+        }
+
+        .from-purple-900\/50 {
+            --tw-gradient-from: rgba(49, 27, 146, 0.5);
+            --tw-gradient-to: rgba(49, 27, 146, 0);
+            --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        }
+
+        .to-gray-900\/50 {
+            --tw-gradient-to: rgba(17, 24, 39, 0.5);
+        }
+
+        .from-gray-900\/50 {
+            --tw-gradient-from: rgba(17, 24, 39, 0.5);
+            --tw-gradient-to: rgba(17, 24, 39, 0);
+            --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        }
+
+        .to-purple-900\/50 {
+            --tw-gradient-to: rgba(49, 27, 146, 0.5);
+        }
+
+        .from-pink-600\/80 {
+            --tw-gradient-from: rgba(168, 133, 237, 0.8);
+            --tw-gradient-to: rgba(168, 133, 237, 0);
+            --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        }
+
+        .to-purple-600\/80 {
+            --tw-gradient-to: rgba(124, 58, 237, 0.8);
+        }
+
+        .from-purple-900\/80 {
+            --tw-gradient-from: rgba(49, 27, 146, 0.8);
+            --tw-gradient-to: rgba(49, 27, 146, 0);
+            --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        }
+
+        .to-transparent {
+            --tw-gradient-to: transparent;
+        }
+
+        /* Borders */
+        .border {
+            border-width: 1px;
+        }
+
+        .border-2 {
+            border-width: 2px;
+        }
+
+        .border-l-4 {
+            border-left-width: 4px;
+        }
+
+        .border-b {
+            border-bottom-width: 1px;
+        }
+
+        .border-t {
+            border-top-width: 1px;
+        }
+
+        .border-purple-400 {
+            border-color: #7C3AED;
+        }
+
+        .border-purple-500 {
+            border-color: #5E35B1;
+        }
+
+        .border-white {
+            border-color: #ffffff;
+        }
+
+        .border-gray-700 {
+            border-color: #374151;
+        }
+
+        .border-purple-500\/20 {
+            border-color: rgba(124, 58, 237, 0.2);
+        }
+
+        .border-white\/20 {
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .rounded-lg {
+            border-radius: 0.5rem;
+        }
+
+        .rounded-xl {
+            border-radius: 0.75rem;
+        }
+
+        .rounded-2xl {
+            border-radius: 1rem;
+        }
+
+        .rounded-full {
+            border-radius: 9999px;
+        }
+
+        /* Effects */
+        .shadow-lg {
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .shadow-xl {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .shadow-2xl {
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .backdrop-blur-md {
+            backdrop-filter: blur(12px);
+        }
+
+        .backdrop-blur-sm {
+            backdrop-filter: blur(4px);
+        }
+
+        /* Opacity */
+        .opacity-0 {
+            opacity: 0;
+        }
+
+        .opacity-100 {
+            opacity: 1;
+        }
+
+        /* Transitions - 70% mais rápidas */
+        .transition-all {
+            transition-property: all;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 10ms;
+        }
+
+        .transition-colors {
+            transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 10ms;
+        }
+
+        .transition-opacity {
+            transition-property: opacity;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 10ms;
+        }
+
+        .transition-transform {
+            transition-property: transform;
+            transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+            transition-duration: 10ms;
+        }
+
+        .duration-300 {
+            transition-duration: 33ms;
+        }
+
+        /* 89% mais rápido que 300ms (original) */
+
+        /* Hover Effects - Mantendo originais */
+        .hover\:text-purple-400:hover {
+            color: #5E35B1;
+        }
+
+        .hover\:text-white:hover {
+            color: #ffffff;
+        }
+
+        .hover\:from-purple-700:hover {
+            --tw-gradient-from: #5E35B1;
+            --tw-gradient-to: rgba(94, 53, 177, 0);
+            --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+        }
+
+        .hover\:to-pink-700:hover {
+            --tw-gradient-to: #7C3AED;
+        }
+
+        .hover\:shadow-xl:hover {
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        .hover\:bg-white\/10:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .hover\:bg-green-600:hover {
+            background-color: #16a34a;
+        }
+
+        .hover\:bg-purple-400:hover {
+            background-color: #7C3AED;
+        }
+
+        .hover\:bg-gray-750:hover {
+            background-color: #374151;
+        }
+
+        .group:hover .group-hover\:text-purple-200 {
+            color: #A885ED;
+        }
+
+        .group:hover .group-hover\:text-green-200 {
+            color: #bbf7d0;
+        }
+
+        .group:hover .group-hover\:text-gray-200 {
+            color: #e5e7eb;
+        }
+
+        .group:hover .group-hover\:scale-110 {
+            transform: scale(1.1);
+        }
+
+        .group:hover .group-hover\:opacity-100 {
+            opacity: 1;
+        }
+
+        /* Display */
+        .hidden {
+            display: none;
+        }
+
+        .block {
+            display: block;
+        }
+
+        .inline {
+            display: inline;
+        }
+
+        .inline-flex {
+            display: inline-flex;
+        }
+
+        @media (min-width: 768px) {
+            .md\:flex {
+                display: flex;
+            }
+
+            .md\:hidden {
+                display: none;
+            }
+        }
+
+        /* Object Fit */
+        .object-cover {
+            object-fit: cover;
+        }
+
+        /* Overflow */
+        .overflow-hidden {
+            overflow: hidden;
+        }
+
+        .overflow-x-hidden {
+            overflow-x: hidden;
+        }
+
+        /* Max Width */
+        .max-w-md {
+            max-width: 28rem;
+        }
+
+        .max-w-2xl {
+            max-width: 42rem;
+        }
+
+        .max-w-3xl {
+            max-width: 48rem;
+        }
+
+        .max-w-4xl {
+            max-width: 56rem;
+        }
+
+        .max-w-6xl {
+            max-width: 72rem;
+        }
+
+        .max-w-7xl {
+            max-width: 80rem;
+        }
+
+        /* Gap */
+        .gap-4 {
+            gap: 1rem;
+        }
+
+        .gap-6 {
+            gap: 1.5rem;
+        }
+
+        .gap-8 {
+            gap: 2rem;
+        }
+
+        .gap-12 {
+            gap: 3rem;
+        }
+
+        /* Max Width */
+        .max-w-lg {
+            max-width: 32rem;
+        }
+
+        /* Custom Animations - Otimizadas com mais movimento e velocidade */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(60px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                opacity: 0;
+                transform: translateX(-80px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes slideInLeft {
+            from {
+                opacity: 0;
+                transform: translateX(80px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        @keyframes scaleIn {
+            from {
+                opacity: 0;
+                transform: scale(0.6);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @keyframes bounceFloat {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+
+        @keyframes typewriter {
+
+            0%,
+            100% {
+                width: 0;
+            }
+
+            20%,
+            80% {
+                width: 100%;
+            }
+        }
+
+        @keyframes typewriter-once {
+            0% {
+                width: 0;
+            }
+
+            100% {
+                width: 100%;
+            }
+        }
+
+        @keyframes blink {
+
+            0%,
+            100% {
+                border-right-color: transparent;
+            }
+
+            50% {
+                border-right-color: #A885ED;
+            }
+
+            /* Roxo Claro */
+        }
+
+        .animate-fade-in-up {
+            animation: fadeInUp 0.066s ease-out;
+        }
+
+        .animate-slide-in-right {
+            animation: slideInRight 0.066s ease-out;
+        }
+
+        .animate-scale-in {
+            animation: scaleIn 0.066s ease-out;
+        }
+
+        .animate-bounce-float {
+            animation: bounceFloat 2s ease-in-out infinite;
+        }
+
+        .typewriter {
+            display: inline-block;
+            overflow: hidden;
+            white-space: nowrap;
+            border-right: 3px solid #A885ED;
+            /* Roxo Claro */
+            width: 0;
+            animation: typewriter-once 2s steps(14) forwards, blink 0.75s step-end infinite;
+        }
+
+        .text-gradient-purple-pink {
+            background: linear-gradient(to right, #A885ED, #7C3AED);
+            /* Gradiente Roxo */
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+        }
+
+        /* Custom Hover Effects - Mantendo originais */
+        .hover-elevate:hover {
+            transform: translateY(-5px);
+        }
+
+        .hover-elevate-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .backdrop-blur-glass {
+            backdrop-filter: blur(10px);
+        }
+
+        /* Custom Backgrounds - NOVA PALETA "ROXO CLEAN" */
+        .bg-gradient-purple-pink {
+            background: linear-gradient(135deg, #7C3AED 0%, #A885ED 100%);
+            /* Gradiente Roxo */
+        }
+
+        .text-gradient-purple-pink {
+            background: linear-gradient(135deg, #7C3AED 0%, #A885ED 100%);
+            /* Gradiente Roxo */
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* AOS Animations - Mantendo originais */
+        [data-aos] {
+            opacity: 0;
+            transition-property: transform, opacity;
+            transition-duration: 1s;
+            /* Duração aumentada */
+            transition-timing-function: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+            /* Easing suave */
+        }
+
+        [data-aos].aos-animate {
+            opacity: 1;
+        }
+
+        [data-aos="fade-up"] {
+            transform: translateY(60px);
+        }
+
+        [data-aos="fade-up"].aos-animate {
+            transform: translateY(0);
+        }
+
+        [data-aos="fade-left"] {
+            transform: translateX(60px);
+        }
+
+        [data-aos="fade-left"].aos-animate {
+            transform: translateX(0);
+        }
+
+        [data-aos="fade-right"] {
+            transform: translateX(-120px);
+        }
+
+        [data-aos="fade-right"].aos-animate {
+            transform: translateX(0);
+        }
+
+        [data-aos="zoom-in"] {
+            transform: scale(0.7);
+        }
+
+        [data-aos="zoom-in"].aos-animate {
+            transform: scale(1);
+        }
+
+        /* AOS Delays */
+        [data-aos-delay="100"] {
+            transition-delay: 0.1s;
+        }
+
+        [data-aos-delay="200"] {
+            transition-delay: 0.2s;
+        }
+
+        [data-aos-delay="300"] {
+            transition-delay: 0.3s;
+        }
+
+        [data-aos-delay="400"] {
+            transition-delay: 0.4s;
+        }
+
+        [data-aos-delay="500"] {
+            transition-delay: 0.5s;
+        }
+
+        [data-aos-delay="600"] {
+            transition-delay: 0.6s;
+        }
+
+        [data-aos-delay="700"] {
+            transition-delay: 0.7s;
+        }
+
+        [data-aos-delay="800"] {
+            transition-delay: 0.8s;
+        }
+
+        /* Loading States para imagens */
+        .lazy-image {
+            transition: opacity 0.3s ease;
+        }
+
+        .lazy-image.loaded {
+            opacity: 1;
+        }
+
+        .img-loading {
+            background: linear-gradient(90deg, #374151 25%, #4b5563 50%, #374151 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+
+        @keyframes loading {
+            0% {
+                background-position: 200% 0;
+            }
+
+            100% {
+                background-position: -200% 0;
+            }
+        }
+
+        /* Performance Optimizations */
+        .will-change-transform {
+            will-change: transform;
+        }
+
+        .gpu-accelerated {
+            transform: translateZ(0);
+        }
+
+        .preco-promocional {
+            color: green;
+        }
+
+        .preco-antigo {
+            color: red;
+            text-decoration: line-through;
+        }
+
+        /* Botão principal estilizado */
+        .btn-principal {
+            background: linear-gradient(90deg, #7C3AED 0%, #5E35B1 100%);
+            /* Gradiente Roxo */
+            color: #fff;
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 2rem;
+            font-size: 1.15rem;
+            font-weight: 600;
+            box-shadow: 0 4px 24px 0 rgba(124, 58, 237, 0.15), 0 1.5px 6px 0 rgba(94, 53, 177, 0.10);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            transition: all 0.2s cubic-bezier(.4, 0, .2, 1);
+            cursor: pointer;
+            outline: none;
+        }
+
+        .btn-principal:hover,
+        .btn-principal:focus {
+            filter: brightness(1.08) saturate(1.2);
+            box-shadow: 0 8px 32px 0 rgba(124, 58, 237, 0.25), 0 3px 12px 0 rgba(94, 53, 177, 0.18);
+            transform: scale(1.04);
+        }
+
+        /* Botão secundário estilizado */
+        .btn-secundario {
+            background: transparent;
+            color: #A885ED;
+            /* Roxo Claro */
+            border: 2px solid #7C3AED;
+            /* Roxo Principal */
+            padding: 1rem 2.5rem;
+            border-radius: 2rem;
+            font-size: 1.15rem;
+            font-weight: 600;
+            box-shadow: 0 2px 12px 0 rgba(124, 58, 237, 0.10);
+            transition: all 0.2s cubic-bezier(.4, 0, .2, 1);
+            cursor: pointer;
+            outline: none;
+        }
+
+        .btn-secundario:hover,
+        .btn-secundario:focus {
+            background: linear-gradient(90deg, #7C3AED 0%, #5E35B1 100%);
+            /* Gradiente Roxo */
+            color: #fff;
+            border-color: #5E35B1;
+            /* Roxo Escuro */
+            box-shadow: 0 6px 24px 0 rgba(124, 58, 237, 0.18);
+            transform: scale(1.04);
+        }
+
+        /* HERO maior no mobile */
+        @media (max-width: 767px) {
+            .hero-section {
+                min-height: 110vh !important;
+                padding-top: 8rem !important;
+                padding-bottom: 6rem !important;
+            }
+
+            /* Mais espaçamento entre botões e foto no mobile */
+            .hero-section .flex {
+                gap: 0.5rem !important;
+                justify-content: center !important;
+            }
+        }
+
+        /* Alinhamento específico para desktop na hero */
+        @media (min-width: 768px) {
+            .hero-section .flex {
+                justify-content: flex-start !important;
+            }
+
+            /* Força alinhamento à esquerda no desktop */
+            .hero-section div[data-aos="fade-right"] {
+                text-align: left !important;
+            }
+
+            .hero-section div[data-aos="fade-right"] h1,
+            .hero-section div[data-aos="fade-right"] h2,
+            .hero-section div[data-aos="fade-right"] p {
+                text-align: left !important;
+            }
+
+            /* Força específica para todos os elementos de texto na hero */
+            .hero-section .text-center {
+                text-align: left !important;
+            }
+
+            /* Sobrescreve qualquer classe Tailwind */
+            section#inicio div.text-center {
+                text-align: left !important;
+            }
+
+            /* Força máxima especificidade para desktop */
+            section#inicio.hero-section div[data-aos="fade-right"].text-center {
+                text-align: left !important;
+            }
+
+            section#inicio.hero-section div[data-aos="fade-right"].text-center h1,
+            section#inicio.hero-section div[data-aos="fade-right"].text-center h2,
+            section#inicio.hero-section div[data-aos="fade-right"].text-center p {
+                text-align: left !important;
+            }
+
+            #mobile-menu-button {
+                margin-left: 0;
+                margin-right: 2.5rem;
+                display: block;
+                padding-left: 0;
+                padding-right: 0;
+                left: auto;
+                right: 0;
+                position: relative;
+            }
+
+            #mobile-menu {
+                position: fixed;
+                left: 0;
+                right: 0;
+                top: 60px;
+                z-index: 100;
+                width: 100vw;
+                max-width: 100vw;
+                border-radius: 0 0 1rem 1rem;
+                background: rgba(0, 0, 0, 0.95);
+                box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+                text-align: center;
+                padding: 2rem 1rem 1.5rem 1rem;
+                overflow-x: hidden;
+            }
+
+            #mobile-menu a {
+                font-size: 1.2rem;
+                padding: 1rem 0;
+                display: block;
+            }
+
+            .md\:flex {
+                display: none !important;
+            }
+        }
+
+        /* Imagens responsivas da hero */
+        .hero-image-desktop {
+            display: none;
+        }
+
+        .hero-image-mobile {
+            display: block;
+        }
+
+        @media (min-width: 768px) {
+            .hero-image-desktop {
+                display: block;
+            }
+
+            .hero-image-mobile {
+                display: none;
+            }
+        }
+
+        /* ================= GALERIA COM ABAS E CARROSSEL ================= */
+
+        /* Estilos das abas harmoniosas */
+        .tab-button {
+            background: transparent;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .tab-button.active {
+            background: linear-gradient(135deg, #7C3AED 0%, #5E35B1 100%);
+            color: white;
+            box-shadow: 0 8px 25px rgba(124, 58, 237, 0.4), 0 4px 10px rgba(94, 53, 177, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .tab-button:hover:not(.active) {
+            color: #D1C4E9;
+            transform: translateY(-1px);
+            background: rgba(124, 58, 237, 0.1);
+        }
+
+        .tab-button:active {
+            transform: translateY(0);
+        }
+
+        /* Estilos do carrossel */
+        .carrossel-container {
+            transition: opacity 0.3s ease;
+        }
+
+        .carrossel-container.hidden {
+            display: none;
+        }
+
+        .carrossel-container.active {
+            display: block;
+        }
+
+        .carrossel-track {
+            position: relative;
+            width: 100%;
+        }
+
+        .carrossel-slides {
+            display: flex;
+            width: 100%;
+        }
+
+        .carrossel-slide {
+            transition: transform 0.3s ease;
+        }
+
+        /* Botões de navegação */
+        .carrossel-btn {
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .carrossel-btn:hover {
+            transform: translateY(-50%) scale(1.1);
+            box-shadow: 0 8px 25px rgba(124, 58, 237, 0.4);
+        }
+
+        .carrossel-btn:active {
+            transform: translateY(-50%) scale(0.95);
+        }
+
+        /* Responsividade do carrossel */
+        @media (max-width: 767px) {
+            .carrossel-slide {
+                width: 100% !important;
+            }
+
+            .carrossel-slide .relative {
+                height: 32rem !important;
+            }
+
+            .carrossel-btn {
+                width: 40px !important;
+                height: 40px !important;
+            }
+
+            .carrossel-btn svg {
+                width: 20px !important;
+                height: 20px !important;
+            }
+
+            /* Transição super rápida no mobile */
+            .carrossel-slides {
+                transition: transform 0.1s ease-out !important;
+            }
+        }
+
+        @media (min-width: 768px) {
+            .carrossel-slide {
+                width: 33.333% !important;
+            }
+
+            .carrossel-slide .relative {
+                height: 32rem !important;
+            }
+        }
+
+        /* Espaçamento maior entre slides do carrossel */
+        .carrossel-slide {
+            padding-left: 1.5rem !important;
+            padding-right: 1.5rem !important;
+        }
+
+        /* Setas do carrossel menores e mais próximas */
+        .carrossel-btn {
+            background: #000 !important;
+            color: #fff !important;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25) !important;
+            border: 3px solid #fff;
+            width: 3rem !important;
+            /* 48px */
+            height: 3rem !important;
+            /* 48px */
+            border-radius: 9999px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .carrossel-btn svg {
+            color: #fff !important;
+            stroke: #fff !important;
+            width: 1.5rem !important;
+            /* 24px */
+            height: 1.5rem !important;
+            /* 24px */
+        }
+
+        .carrossel-btn:hover {
+            transform: scale(1.12);
+            box-shadow: 0 8px 32px rgba(124, 58, 237, 0.25), 0 3px 12px 0 rgba(94, 53, 177, 0.18);
+            border-color: #7C3AED;
+        }
+
+        /* Indicadores dos slides */
+        .slide-indicator {
+            transition: all 0.3s ease;
+        }
+
+        .slide-indicator:hover {
+            transform: scale(1.2);
+            background-color: #7C3AED !important;
+        }
+
+        .slide-indicator.active {
+            background-color: #5E35B1 !important;
+            transform: scale(1.1);
+        }
+
+        /* Estilos para setas desabilitadas */
+        .carrossel-btn.disabled {
+            opacity: 0.3 !important;
+            cursor: not-allowed !important;
+            pointer-events: none !important;
+        }
+
+        .carrossel-btn.disabled:hover {
+            transform: none !important;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25) !important;
+        }
+
+        .carrossel-btn.disabled svg {
+            opacity: 0.5 !important;
+        }
+
+        /* Estilos para o modal de imagem */
+        #image-modal {
+            backdrop-filter: blur(8px);
+            transition: opacity 0.3s ease;
+        }
+
+        #image-modal img {
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            transition: transform 0.3s ease;
+        }
+
+        #image-modal img:hover {
+            transform: scale(1.02);
+        }
+
+        /* Cursor pointer para as imagens do carrossel */
+        .carrossel-slide img {
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .carrossel-slide img:hover {
+            transform: scale(1.05);
+        }
+
+        /* Setas sobre as fotos do carrossel */
+        .carrossel-track .absolute {
+            z-index: 20;
+        }
+
+        .carrossel-track .carrossel-btn {
+            backdrop-filter: blur(8px);
+            background: rgba(0, 0, 0, 0.7) !important;
+            border: 2px solid rgba(255, 255, 255, 0.3) !important;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4) !important;
+        }
+
+        .carrossel-track .carrossel-btn:hover {
+            background: rgba(124, 58, 237, 0.8) !important;
+            border-color: rgba(255, 255, 255, 0.5) !important;
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 767px) {
+            .carrossel-track .prev-btn {
+                left: 2px !important;
+                width: 40px !important;
+                height: 40px !important;
+            }
+
+            .carrossel-track .next-btn {
+                right: 2px !important;
+                width: 40px !important;
+                height: 40px !important;
+            }
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            margin-bottom: 15px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        .faq-item.active {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: rgba(124, 58, 237, 0.3);
+        }
+
+        .faq-question {
+            padding: 20px 25px;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 1rem;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            outline: none;
+            border: none;
+            box-shadow: none;
+        }
+
+        .faq-question:focus {
+            outline: none;
+            border: none;
+            box-shadow: none;
+        }
+
+        .faq-question:hover {
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .faq-icon {
+            font-size: 1.1rem;
+            transition: transform 0.3s ease;
+            color: #7C3AED;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transition: max-height 0.5s cubic-bezier(.4, 0, .2, 1), opacity 0.4s cubic-bezier(.4, 0, .2, 1), padding 0.4s cubic-bezier(.4, 0, .2, 1);
+            background: rgba(0, 0, 0, 0.2);
+            padding: 0 25px;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 800px;
+            opacity: 1;
+            padding: 20px 25px;
+        }
+
+        .faq-answer p {
+            line-height: 1.6;
+            color: #e2e8f0;
+            font-size: 1rem;
+            margin: 0;
+        }
+
+        @media (max-width: 767px) {
+            .faq-container {
+                padding: 0 15px;
+            }
+
+            .faq-question {
+                padding: 20px 25px;
+                font-size: 1rem;
+            }
+
+            .faq-answer {
+                padding: 0 25px;
+            }
+        }
+
+    </style>
+</head>
+
+<body class="bg-gradient-to-br from-purple-900 via-gray-900 to-black text-white overflow-x-hidden">
+
+    <!-- ================= NAVBAR ================= -->
+    <nav role="navigation" aria-label="Menu principal"
+        class="fixed top-0 w-full z-50 bg-black/20 backdrop-blur-md border-b border-purple-500/20 shadow-md shadow-purple-500/10">
+        <div class="container max-w-screen-xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+
+                <!-- Logo -->
+                <div class="flex items-center space-x-3 w-full md:w-auto justify-center md:justify-start">
+                    <img src="https://placehold.co/32x32/7C3AED/FFFFFF?text=AB" alt="Logo" class="w-8 h-8 mr-2"
+                        style="display:inline-block;vertical-align:middle;">
+                    <div>
+                        <div class="text-2xl font-bold text-white">
+                            Ana Beatriz
+                        </div>
+                        <div class="text-xs text-purple-300 font-medium">
+                            Massoterapeuta
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex space-x-8 text-white">
+                    <a href="#inicio" class="hover:text-purple-400 transition-colors no-underline">Início</a>
+                    <a href="#servicos" class="hover:text-purple-400 transition-colors no-underline">Serviços</a>
+                    <a href="#sobre" class="hover:text-purple-400 transition-colors no-underline">Sobre</a>
+                    <a href="#galeria" class="hover:text-purple-400 transition-colors no-underline">Galeria</a>
+                    <a href="#faq" class="hover:text-purple-400 transition-colors no-underline">FAQ</a>
+                    <a href="#contato" class="hover:text-purple-400 transition-colors no-underline">Contato</a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+
+
+    <!-- ================= HERO ================= -->
+    <section id="inicio" class="pt-20 pb-20 px-4 hero-section">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center min-h-[80vh]">
+                <div class="text-center md:text-left" data-aos="fade-right">
+                    <p class="text-purple-300 text-sm font-semibold mb-4 uppercase tracking-wide">
+                        MASSOTERAPIA PROFISSIONAL EM NITERÓI E REGIÃO
+                    </p>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-4 leading-tight">
+                        <span class="text-yellow-400">Olá,</span>
+                        <br>
+                        <span class="text-gradient-purple-pink">
+                            Eu sou Ana Beatriz
+                        </span>
+                    </h1>
+                    <h2 class="text-2xl md:text-3xl text-purple-200 font-light mb-6"><span>Massoterapeuta</span></h2>
+                    <p class="text-gray-300 text-lg leading-relaxed mb-8 max-w-lg mx-auto md:mx-0">
+                        Massoterapeuta formada com 10 anos de experiência, especialista em técnicas terapêuticas,
+                        relaxantes e revitalizantes. Atendimento exclusivo em Niterói com cuidado,
+                        profissionalismo e acolhimento em cada sessão.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                        <button onclick="openWhatsApp()" class="btn-principal">
+                            <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488" />
+                            </svg>
+                            Agendar Sessão
+                        </button>
+                        <button onclick="document.getElementById('servicos').scrollIntoView({behavior: 'smooth'})"
+                            class="btn-secundario">
+                            Ver Serviços
+                        </button>
+                    </div>
+                </div>
+                <div class="relative" data-aos="fade-left" data-aos-delay="100">
+                    <div class="w-80 h-96 md:w-[28rem] md:h-[32rem] flex items-center justify-center mx-auto">
+                        <!-- Imagem da hero - carregamento otimizado -->
+                        <img src="https://placehold.co/448x512/E9D5FF/311B92?text=Ana+Beatriz" alt="Foto da Ana Beatriz"
+                            class="w-full h-full object-cover rounded-2xl shadow-2xl" loading="eager"
+                            fetchpriority="high" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de promoção removida conforme solicitado -->
+
+    <!-- ================= SERVIÇOS ================= -->
+    <section id="servicos" class="py-20 px-4">
+        <div class="container mx-auto max-w-7xl">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <p class="text-purple-400 text-sm font-semibold mb-2 uppercase tracking-wide">
+                    Serviços
+                </p>
+                <h2 class="text-5xl font-bold text-gradient-purple-pink mb-6">
+                    Conheça Nossos Serviços
+                </h2>
+                <p class="text-gray-300 text-xl max-w-3xl mx-auto">
+                    Cada sessão é personalizada para proporcionar relaxamento e alívio terapêutico.
+                    Atendimento no Centro e Zona Sul de Niterói.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white/5 backdrop-blur-sm border-purple-500/20 rounded-lg p-6 hover:bg-white/10 transition-all duration-300 group hover-elevate-card"
+                    data-aos="fade-up" data-aos-delay="10">
+                    <h3
+                        class="text-xl font-semibold text-purple-300 mb-4 group-hover:text-purple-200 transition-colors text-center">
+                        Massagem Terapêutica
+                    </h3>
+                    <p
+                        class="text-gray-300 text-sm leading-relaxed group-hover:text-gray-200 transition-colors mb-4 text-center">
+                        Massagem focada no alívio de dores musculares e tensões. Ideal para quem sofre com dores nas
+                        costas, pescoço e ombros.
+                    </p>
+                    <div class="text-center">
+                        <p
+                            class="text-green-400 font-medium group-hover:text-green-300 transition-colors text-center text-2xl">
+                            R$ 120
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-sm border-purple-500/20 rounded-lg p-6 hover:bg-white/10 transition-all duration-300 group hover-elevate-card"
+                    data-aos="fade-up" data-aos-delay="10">
+                    <h3
+                        class="text-xl font-semibold text-purple-300 mb-4 group-hover:text-purple-200 transition-colors text-center">
+                        Massagem Relaxante
+                    </h3>
+                    <p
+                        class="text-gray-300 text-sm leading-relaxed group-hover:text-gray-200 transition-colors mb-4 text-center">
+                        Massagem suave que promove relaxamento profundo, reduz o estresse e a ansiedade. Ideal para
+                        momentos de autocuidado.
+                    </p>
+                    <div class="text-center">
+                        <p
+                            class="text-green-400 font-medium group-hover:text-green-300 transition-colors text-center text-2xl">
+                            R$ 110
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-sm border-purple-500/20 rounded-lg p-6 hover:bg-white/10 transition-all duration-300 group hover-elevate-card"
+                    data-aos="fade-up" data-aos-delay="10">
+                    <h3
+                        class="text-xl font-semibold text-purple-300 mb-4 group-hover:text-purple-200 transition-colors text-center">
+                        Drenagem Linfática
+                    </h3>
+                    <p
+                        class="text-gray-300 text-sm leading-relaxed group-hover:text-gray-200 transition-colors mb-4 text-center">
+                        Técnica que estimula o sistema linfático, reduz inchaços e melhora a circulação. Excelente para
+                        desintoxicação do corpo.
+                    </p>
+                    <div class="text-center">
+                        <p
+                            class="text-green-400 font-medium group-hover:text-green-300 transition-colors text-center text-2xl">
+                            R$ 130
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-sm border-purple-500/20 rounded-lg p-6 hover:bg-white/10 transition-all duration-300 group hover-elevate-card"
+                    data-aos="fade-up" data-aos-delay="10">
+                    <h3
+                        class="text-xl font-semibold text-purple-300 mb-4 group-hover:text-purple-200 transition-colors text-center">
+                        Massagem Nuru
+                    </h3>
+                    <p
+                        class="text-gray-300 text-sm leading-relaxed group-hover:text-gray-200 transition-colors mb-4 text-center">
+                        Técnica japonesa sensual que utiliza gel especial para deslizar pelo corpo, proporcionando
+                        relaxamento profundo e estimulação dos sentidos.
+                    </p>
+                    <div class="text-center">
+                        <p
+                            class="text-green-400 font-medium group-hover:text-green-300 transition-colors text-center text-2xl">
+                            R$ 180
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-sm border-purple-500/20 rounded-lg p-6 hover:bg-white/10 transition-all duration-300 group hover-elevate-card"
+                    data-aos="fade-up" data-aos-delay="10">
+                    <h3
+                        class="text-xl font-semibold text-purple-300 mb-4 group-hover:text-purple-200 transition-colors text-center">
+                        Tantrica
+                    </h3>
+                    <p
+                        class="text-gray-300 text-sm leading-relaxed group-hover:text-gray-200 transition-colors mb-4 text-center">
+                        Massagem sensorial que combina técnicas milenares para despertar a energia vital. Proporciona
+                        relaxamento profundo e conexão entre corpo e mente.
+                    </p>
+                    <div class="text-center">
+                        <p
+                            class="text-green-400 font-medium group-hover:text-green-300 transition-colors text-center text-2xl">
+                            R$ 200
+                        </p>
+                    </div>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-sm border-purple-500/20 rounded-lg p-6 hover:bg-white/10 transition-all duration-300 group hover-elevate-card"
+                    data-aos="fade-up" data-aos-delay="10">
+                    <h3
+                        class="text-xl font-semibold text-purple-300 mb-4 group-hover:text-purple-200 transition-colors text-center">
+                        Vivência Mútua
+                    </h3>
+                    <p
+                        class="text-gray-300 text-sm leading-relaxed group-hover:text-gray-200 transition-colors mb-4 text-center">
+                        Experiência única para casais que busca promover a conexão e intimidade. Inclui técnicas
+                        especiais de massagem e relaxamento a dois.
+                    </p>
+                    <div class="text-center">
+                        <p
+                            class="text-green-400 font-medium group-hover:text-green-300 transition-colors text-center text-2xl">
+                            R$ 380
+                        </p>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="py-20 px-4 bg-gradient-to-r from-purple-900/50 to-gray-900/50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="relative order-2 md:order-1" data-aos="fade-right" data-aos-delay="100">
+                    <div class="w-full max-w-sm h-96 md:max-w-lg md:h-[32rem] flex items-center justify-center mx-auto">
+                        <img src="https://placehold.co/448x512/E9D5FF/311B92?text=Sobre+Mim" alt="Foto da Ana Beatriz"
+                            class="w-full h-full object-cover rounded-xl shadow-xl mx-auto" />
+                    </div>
+                </div>
+                <div class="space-y-6 order-1 md:order-2" data-aos="fade-left">
+                    <p class="text-purple-300 text-lg font-medium">SOBRE MIM</p>
+                    <h2 class="text-4xl font-bold text-gradient-purple-pink">
+                        Ana Beatriz - Massoterapeuta no Centro e Zona Sul de Niterói
+                    </h2>
+                    <p class="text-gray-300 leading-relaxed">
+                        Sou a Bia, massoterapeuta formada com 10 anos de experiência. Especializada em diversas
+                        técnicas terapêuticas e relaxantes para proporcionar bem-estar e alívio de dores.
+                    </p>
+                    <p class="text-gray-300 leading-relaxed">
+                        Atuo com massagens personalizadas, humanizadas e respeitosas para cada necessidade.
+                        Sigo protocolos rigorosos de higiene e conforto. Meu espaço é preparado para
+                        oferecer uma experiência completa de relaxamento e cuidado.
+                    </p>
+
+                    <div class="grid grid-cols-3 gap-8 pt-8">
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-purple-400 mb-2 counter" data-target="10">0</div>
+                            <div class="text-purple-200 text-sm">Anos de Experiência</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-green-400 mb-2 counter" data-target="99.8">0</div>
+                            <div class="text-purple-200 text-sm">% de Satisfação</div>
+                        </div>
+                        <div class="text-center">
+                            <div class="text-4xl font-bold text-purple-200 mb-2 counter" data-target="300">0</div>
+                            <div class="text-purple-200 text-sm">+ clientes atendidos</div>
+                        </div>
+                    </div>
+
+                    <div class="pt-6 italic text-purple-200 text-xl relative">
+                        <div class="absolute left-0 top-0 bottom-0 w-1 bg-gradient-to-b from-purple-300 to-purple-400 rounded-full">
+                        </div>
+                        <div class="pl-4">
+                            "Cada sessão é pensada para oferecer o máximo de conforto,
+                            aliviar suas tensões e proporcionar uma experiência relaxante que você
+                            sempre sonhou em ter."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="py-20 px-4 bg-gradient-to-r from-gray-900/50 to-purple-900/50">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-gradient-purple-pink mb-6">
+                    Galeria
+                </h2>
+                <p class="text-gray-300 text-xl max-w-3xl mx-auto">
+                    Confira fotos da profissional e do ambiente de trabalho.
+                </p>
+            </div>
+
+            <!-- Abas da Galeria -->
+            <div class="flex justify-center mb-16" data-aos="fade-up">
+                <div
+                    class="bg-black/40 backdrop-blur-md rounded-2xl p-1 border border-purple-500/30 shadow-xl w-full max-w-xs mx-auto flex flex-col gap-2 items-center sm:flex-row sm:gap-0 sm:max-w-none">
+                    <button id="tab-profissional"
+                        class="tab-button active w-full sm:w-auto px-8 py-4 rounded-xl text-white font-semibold text-lg transition-all duration-300 text-center"
+                        onclick="switchTab('profissional')">
+                        👩‍⚕️ Profissional
+                    </button>
+                    <button id="tab-espaco"
+                        class="tab-button w-full sm:w-auto px-8 py-4 rounded-xl text-gray-300 font-semibold text-lg transition-all duration-300 text-center"
+                        onclick="switchTab('espaco')">
+                        🏠 Espaço
+                    </button>
+                </div>
+            </div>
+
+            <!-- Galeria Profissional -->
+            <div id="galeria-profissional" class="galeria-container active" data-aos="fade-up">
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <!-- Foto 1 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/A885ED/FFFFFF?text=Galeria+1" alt="Ana Beatriz - Profissional 1"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/A885ED/FFFFFF?text=Galeria+1', 'Ana Beatriz - Profissional 1')">
+                    </div>
+                    <!-- Foto 2 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/A885ED/FFFFFF?text=Galeria+2" alt="Ana Beatriz - Profissional 2"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/A885ED/FFFFFF?text=Galeria+2', 'Ana Beatriz - Profissional 2')">
+                    </div>
+                    <!-- Foto 3 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/A885ED/FFFFFF?text=Galeria+3" alt="Ana Beatriz - Profissional 3"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/A885ED/FFFFFF?text=Galeria+3', 'Ana Beatriz - Profissional 3')">
+                    </div>
+                    <!-- Foto 4 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/A885ED/FFFFFF?text=Galeria+4" alt="Ana Beatriz - Profissional 4"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/A885ED/FFFFFF?text=Galeria+4', 'Ana Beatriz - Profissional 4')">
+                    </div>
+                    <!-- Foto 5 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/A885ED/FFFFFF?text=Galeria+5" alt="Ana Beatriz - Profissional 5"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/A885ED/FFFFFF?text=Galeria+5', 'Ana Beatriz - Profissional 5')">
+                    </div>
+                    <!-- Foto 6 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/A885ED/FFFFFF?text=Galeria+6" alt="Ana Beatriz - Profissional 6"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/A885ED/FFFFFF?text=Galeria+6', 'Ana Beatriz - Profissional 6')">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Galeria Espaço -->
+            <div id="galeria-espaco" class="galeria-container hidden" data-aos="fade-up">
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <!-- Foto 1 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/5E35B1/FFFFFF?text=Espaço+1"
+                            alt="Espaço de Trabalho 1"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/5E35B1/FFFFFF?text=Espaço+1', 'Espaço de Trabalho 1')">
+                    </div>
+                    <!-- Foto 2 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/5E35B1/FFFFFF?text=Espaço+2"
+                            alt="Espaço de Trabalho 2"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/5E35B1/FFFFFF?text=Espaço+2', 'Espaço de Trabalho 2')">
+                    </div>
+                    <!-- Foto 3 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/5E35B1/FFFFFF?text=Espaço+3"
+                            alt="Espaço de Trabalho 3"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/5E35B1/FFFFFF?text=Espaço+3', 'Espaço de Trabalho 3')">
+                    </div>
+                    <!-- Foto 4 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/5E35B1/FFFFFF?text=Espaço+4"
+                            alt="Espaço de Trabalho 4"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/5E35B1/FFFFFF?text=Espaço+4', 'Espaço de Trabalho 4')">
+                    </div>
+                    <!-- Foto 5 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/5E35B1/FFFFFF?text=Espaço+5"
+                            alt="Espaço de Trabalho 5"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/5E35B1/FFFFFF?text=Espaço+5', 'Espaço de Trabalho 5')">
+                    </div>
+                    <!-- Foto 6 -->
+                    <div class="relative group overflow-hidden rounded-xl aspect-[3/4]">
+                        <img src="https://placehold.co/300x400/5E35B1/FFFFFF?text=Espaço+6"
+                            alt="Espaço de Trabalho 6"
+                            class="w-full h-full object-cover transition-transform duration-300 group-hover:scale-110"
+                            onclick="openImageModal('https://placehold.co/600x800/5E35B1/FFFFFF?text=Espaço+6', 'Espaço de Trabalho 6')">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="depoimentos" class="py-20 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <p class="text-purple-400 text-sm font-semibold mb-2 uppercase tracking-wide">
+                    Depoimentos
+                </p>
+                <h2 class="text-4xl font-bold text-gradient-purple-pink mb-6">
+                    O Que Dizem Nossos Clientes
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Depoimento 1 -->
+                <div class="bg-white/5 backdrop-blur-sm border-purple-500/20 rounded-lg p-8 flex flex-col text-left" data-aos="fade-up" data-aos-delay="100">
+                    <svg class="w-10 h-10 text-yellow-400 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M6,17H9.5L11,13V7H5V13H8.5L7,17H6M14,17H17.5L19,13V7H13V13H16.5L15,17H14Z" />
+                    </svg>
+                    <div class="flex mb-4">
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-300 mb-4 italic">"Minha primeira sessão de massagem terapêutica com a Ana foi
+                        incrível. Cheguei com dores nas costas que me incomodavam há meses e saí me sentindo renovada. O
+                        ambiente é aconchegante e ela realmente entende do que faz."</p>
+                    <p class="text-purple-300 font-semibold mt-auto">— Camila Ribeiro</p>
+                </div>
+
+                <!-- Depoimento 2 -->
+                <div class="bg-white/5 backdrop-blur-sm border-purple-500/20 rounded-lg p-8 flex flex-col text-left" data-aos="fade-up" data-aos-delay="200">
+                    <svg class="w-10 h-10 text-yellow-400 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M6,17H9.5L11,13V7H5V13H8.5L7,17H6M14,17H17.5L19,13V7H13V13H16.5L15,17H14Z" />
+                    </svg>
+                    <div class="flex mb-4">
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-300 mb-4 italic">"Faço drenagem linfática mensalmente com a Ana e os resultados
+                        são surpreendentes. Ela é extremamente profissional, explica todo o processo e as técnicas que
+                        utiliza. Minha retenção de líquidos diminuiu consideravelmente."</p>
+                    <p class="text-purple-300 font-semibold mt-auto">— Fernanda Lopes</p>
+                </div>
+
+                <!-- Depoimento 3 -->
+                <div class="bg-white/5 backdrop-blur-sm border-purple-500/20 rounded-lg p-8 flex flex-col text-left" data-aos="fade-up" data-aos-delay="300">
+                    <svg class="w-10 h-10 text-yellow-400 mb-4" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M6,17H9.5L11,13V7H5V13H8.5L7,17H6M14,17H17.5L19,13V7H13V13H16.5L15,17H14Z" />
+                    </svg>
+                    <div class="flex mb-4">
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                        <i data-lucide="star" class="w-5 h-5 fill-yellow-400 text-yellow-400"></i>
+                    </div>
+                    <p class="text-gray-300 mb-4 italic">"Depois de semanas de estresse no trabalho, a massagem
+                        relaxante da Ana foi exatamente o que eu precisava. O ambiente tranquilo, a música suave e as
+                        técnicas dela me fizeram esquecer completamente dos problemas. Saí de lá renovada!"</p>
+                    <p class="text-purple-300 font-semibold mt-auto">— Juliana Teixeira</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section id="faq" class="py-20 px-4 bg-gradient-to-br from-purple-900 via-gray-900 to-black">
+        <div class="container mx-auto max-w-2xl">
+            <div class="text-center mb-8">
+                <p class="text-purple-400 text-sm font-semibold mb-2 uppercase tracking-wide">PERGUNTAS FREQUENTES</p>
+                <h2 class="text-5xl font-bold text-gradient-purple-pink mb-6">Tire Suas Dúvidas</h2>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>1. Precisa marcar hora ou só aparecer?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Recomendamos que você marque um horário antecipadamente para garantir um atendimento mais
+                            rápido e personalizado. No entanto, também aceitamos clientes que chegam sem agendamento,
+                            mas o tempo de espera pode variar dependendo da demanda do dia.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>2. Como funciona a promoção para amigos?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Nossa promoção para amigos funciona da seguinte forma: quando você indica um amigo e ele
+                            realiza seu primeiro serviço, ambos ganham 20% de desconto no próximo atendimento. É uma
+                            forma de agradecermos pela confiança e de incentivar novos clientes a conhecerem nosso
+                            trabalho.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>3. Me passa o endereço?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Nosso endereço é: Rua das Flores, 123 - Centro, São Paulo - SP, CEP: 01234-567. Estamos
+                            localizados próximo ao metrô e temos estacionamento próprio para maior comodidade dos nossos
+                            clientes. Você também pode nos encontrar facilmente pelo GPS ou aplicativos de mapa.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>4. Qual a melhor joia para cicatrização, aço ou titânio?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Para cicatrização, o titânio é superior ao aço. O titânio é biocompatível, hipoalergênico e
+                            não causa reações alérgicas na maioria das pessoas. Já o aço cirúrgico, embora seja uma boa
+                            opção, pode causar reações em pessoas sensíveis ao níquel. Recomendamos sempre o titânio
+                            para piercings novos.</p>
+                    </div>
+                </div>
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                    <div class="faq-question" onclick="toggleFaq(this)">
+                        <span>5. Quais formas de pagamento?</span>
+                        <span class="faq-icon">▼</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Aceitamos diversas formas de pagamento para sua comodidade: dinheiro, cartão de crédito (até
+                            3x sem juros), cartão de débito, PIX e transferências bancárias. Para procedimentos mais
+                            caros, também oferecemos parcelamento especial. Consulte nossas condições no momento do
+                            agendamento.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    </section>
+    
+
+    <!-- ================= CONTATO ================= -->
+    <section id="contato" class="py-20 px-4 bg-gradient-to-r from-purple-900/30 to-purple-900/30">
+        <div class="container mx-auto max-w-4xl text-center">
+            <div data-aos="fade-up">
+                <h2 class="text-4xl font-bold text-gradient-purple-pink mb-6">
+                    Pronta para Sua Sessão de Massagem?
+                </h2>
+                <p class="text-gray-300 text-xl mb-8 max-w-2xl mx-auto">
+                    Entre em contato e agende seu horário. Atendimento personalizado de massoterapia no Centro e Zona
+                    Sul de Niterói.
+                </p>
+                <button onclick="openWhatsApp()" class="btn-principal">
+                    <svg class="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488" />
+                    </svg>
+                    Agendar Sessão
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <button onclick="openWhatsApp()"
+            class="bg-green-500 hover:bg-green-600 text-white p-4 rounded-full shadow-lg md:shadow-2xl transition-all duration-300 animate-bounce-float"
+            title="Conversar no WhatsApp">
+            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488" />
+            </svg>
+        </button>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="py-16 px-4 bg-black/80 backdrop-blur-sm border-t border-purple-500/20">
+        <div class="container mx-auto max-w-6xl">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <!-- Coluna 1: Massoterapia Ana Beatriz -->
+                <div>
+                    <h3 class="text-2xl font-bold text-white mb-4">Massoterapia Ana Beatriz</h3>
+                    <p class="text-gray-300 leading-relaxed mb-4">
+                        Especialista em massagens terapêuticas e relaxantes em Niterói com 10 anos de experiência.
+                    </p>
+                    <div class="flex items-center space-x-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="text-purple-300">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                        <a href="https://www.instagram.com/ana_massoterapia" target="_blank"
+                            class="text-lg font-medium text-gradient-purple-pink">@ana_massoterapia</a>
+                    </div>
+                </div>
+
+                <!-- Coluna 2: Contato e Localização -->
+                <div>
+                    <h3 class="text-xl font-semibold text-purple-300 mb-4">Contato</h3>
+                    <ul class="space-y-3 text-gray-300">
+                        <li class="flex items-center">
+                            <svg class="w-5 h-5 mr-2 text-green-400" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                </path>
+                            </svg>
+                            (21) 97253-7486
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 mr-2 text-purple-400 mt-1" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            <span>Av Ernani do Amaral Peixoto 334, Ed Guanabara<br>Centro, Niterói - RJ</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Coluna 3: Horários -->
+                <div>
+                    <h3 class="text-xl font-semibold text-purple-300 mb-4">Horários</h3>
+                    <ul class="space-y-2 text-gray-300">
+                        <li class="flex justify-between">
+                            <span>Segunda - Sexta:</span>
+                            <span>9:00 - 20:00</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Sábado:</span>
+                            <span>9:00 - 17:00</span>
+                        </li>
+                        <li class="flex justify-between">
+                            <span>Domingo:</span>
+                            <span>9:00 - 15:00</span>
+                        </li>
+                        <li class="mt-4 text-purple-300 italic">
+                            * Atendimento mediante agendamento prévio
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-700 pt-8 text-center" style="border-top-width:1px; border-color:#232a38;">
+            <p class="text-gray-400">
+                2025 Ana Beatriz Massoterapia. Todos os direitos reservados.
+            </p>
+            <p class="text-gray-500 text-sm mt-2">
+                Desenvolvido por Charles
+            </p>
+        </div>
+    </footer>
+
+    <!-- Scripts Otimizados -->
+    <script>
+        // Ícones SVG otimizados - Substituindo Lucide
+        const Icons = {
+            lips: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20.5c4.5-1.5 7.5-4 7.5-7.5 0-3-2.5-5.5-5.5-5.5S8.5 10 8.5 13c0 1.5.5 3 1.5 4"/>
+                <path d="M12 20.5c-4.5-1.5-7.5-4-7.5-7.5 0-3 2.5-5.5 5.5-5.5S15.5 10 15.5 13c0 1.5-.5 3-1.5 4"/>
+            </svg>`,
+
+            star: `<svg viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26"/>
+            </svg>`,
+
+            camera: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                <circle cx="12" cy="13" r="4"/>
+            </svg>`,
+
+            whatsapp: `<svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+            </svg>`,
+
+            nuru: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12c0 4.97-4.03 9-9 9s-9-4.03-9-9 4.03-9 9-9 9 4.03 9 9z"/>
+                <path d="M9 12h6"/>
+                <path d="M12 9v6"/>
+            </svg>`,
+
+            tantrica: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>`,
+
+            vivencia: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+                <path d="M8 14h8"/>
+            </svg>`,
+
+            terapeutica: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 8h1a4 4 0 0 1 0 8h-1"/>
+                <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/>
+                <line x1="6" y1="1" x2="6" y2="4"/>
+                <line x1="10" y1="1" x2="10" y2="4"/>
+                <line x1="14" y1="1" x2="14" y2="4"/>
+            </svg>`,
+
+            relaxante: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+            </svg>`,
+
+            drenagem: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
+            </svg>`
+        };
+
+        // Função para inserir ícones
+        function insertIcon(iconName, element) {
+            if (Icons[iconName] && element) {
+                element.innerHTML = Icons[iconName];
+            }
+        }
+
+        // Inicializar ícones quando o DOM carregar
+        document.addEventListener('DOMContentLoaded', function () {
+            // Substituir todos os ícones data-icon
+            const iconElements = document.querySelectorAll('[data-icon]');
+            iconElements.forEach(element => {
+                const iconName = element.getAttribute('data-icon');
+                insertIcon(iconName, element);
+            });
+        });
+
+        // Exportar para uso global
+        window.Icons = Icons;
+        window.insertIcon = insertIcon;
+    </script>
+    <script>
+        // JavaScript Otimizado - Mantendo Visual Original
+
+        // Configurações
+        const CONFIG = {
+            whatsappNumber: "5521972537486",
+            whatsappMessage: "Olá! Gostaria de agendar uma massagem com a Ana Beatriz. Podemos conversar?",
+            animationDuration: 10, // Ainda mais rápido
+            counterDuration: 6000 // Velocidade bem mais lenta para os stats (6 segundos)
+        };
+
+        // Intersection Observer para animações AOS (substitui biblioteca)
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const animationObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const element = entry.target;
+                    // Deixar o delay praticamente zero para o efeito ser instantâneo
+                    const originalDelay = element.getAttribute('data-aos-delay') || 0;
+                    const delay = 0; // Efeito super rápido
+                    setTimeout(() => {
+                        element.classList.add('aos-animate');
+                    }, delay);
+                    animationObserver.unobserve(element);
+                }
+            });
+        }, observerOptions);
+
+        // Inicializar AOS customizado
+        function initAOS() {
+            const elements = document.querySelectorAll('[data-aos]');
+            elements.forEach(element => {
+                animationObserver.observe(element);
+            });
+        }
+
+        // Inicializar ícones Lucide customizados
+        function initLucideIcons() {
+            const iconElements = document.querySelectorAll('[data-lucide]');
+            iconElements.forEach(element => {
+                const iconName = element.getAttribute('data-lucide');
+                if (Icons[iconName]) {
+                    element.innerHTML = Icons[iconName];
+                }
+            });
+        }
+
+        // Intersection Observer para contadores
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.dataset.animated) {
+                    const counter = entry.target;
+                    const target = parseFloat(counter.dataset.target);
+                    counter.dataset.animated = 'true';
+                    animateCounter(counter, target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        // Intersection Observer para lazy loading
+        const imageObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const img = entry.target;
+                    img.src = img.dataset.src;
+                    img.classList.remove('img-loading');
+                    img.addEventListener('load', () => {
+                        img.classList.add('loaded');
+                    });
+                    imageObserver.unobserve(img);
+                }
+            });
+        });
+
+        // Função para abrir WhatsApp
+        function openWhatsApp() {
+            const whatsappLink = `https://wa.me/${CONFIG.whatsappNumber}?text=${encodeURIComponent(CONFIG.whatsappMessage)}`;
+            window.open(whatsappLink, '_blank');
+        }
+
+        // Animação de contadores
+        function animateCounter(element, target) {
+            const start = 0;
+            const startTime = Date.now();
+
+            function updateCounter() {
+                const now = Date.now();
+                const progress = Math.min((now - startTime) / CONFIG.counterDuration, 1);
+                const easeOut = 1 - Math.pow(1 - progress, 3);
+                const current = Math.floor(start + (target - start) * easeOut);
+
+                element.textContent = current;
+
+                if (progress < 1) {
+                    requestAnimationFrame(updateCounter);
+                } else {
+                    element.textContent = target;
+                }
+            }
+
+            updateCounter();
+        }
+
+        // Inicializar animações
+        function initAnimations() {
+            const animatedElements = document.querySelectorAll('.fade-in, .slide-in-right, .scale-in');
+            animatedElements.forEach(element => {
+                animationObserver.observe(element);
+            });
+        }
+
+        // Inicializar lazy loading
+        function initLazyLoading() {
+            const images = document.querySelectorAll('img[data-src]');
+            images.forEach(img => {
+                img.classList.add('img-loading');
+                imageObserver.observe(img);
+            });
+        }
+
+        // Inicializar contadores
+        function initCounters() {
+            const counters = document.querySelectorAll('.counter');
+            counters.forEach(counter => {
+                counterObserver.observe(counter);
+            });
+        }
+
+        // Smooth scrolling para links internos
+        function initSmoothScrolling() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            links.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+
+                    if (targetElement) {
+                        const offsetTop = targetElement.offsetTop - 80;
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        }
+
+        // FAQ Accordion
+        function toggleFaq(element) {
+            const faqItem = element.parentElement;
+            const isActive = faqItem.classList.contains('active');
+            
+            // Fecha todos os outros itens antes de abrir o novo
+            document.querySelectorAll('.faq-item').forEach(item => {
+                if (item !== faqItem) {
+                    item.classList.remove('active');
+                }
+            });
+            
+            // Alterna a classe 'active' no item clicado
+            faqItem.classList.toggle('active');
+        }
+
+
+        // Navbar scroll effect
+        function initNavbarEffect() {
+            let ticking = false;
+
+            function updateNavbar() {
+                const navbar = document.querySelector('nav');
+                if (navbar) {
+                    if (window.scrollY > 50) {
+                        navbar.classList.add('scrolled');
+                    } else {
+                        navbar.classList.remove('scrolled');
+                    }
+                }
+                ticking = false;
+            }
+
+            window.addEventListener('scroll', function () {
+                if (!ticking) {
+                    requestAnimationFrame(updateNavbar);
+                    ticking = true;
+                }
+            });
+        }
+
+        // Mobile menu toggle
+        function toggleMobileMenu() {
+            const mobileMenu = document.getElementById('mobile-menu');
+            if (mobileMenu) {
+                mobileMenu.classList.toggle('hidden');
+            }
+        }
+
+        // ================= GALERIA COM ABAS E CARROSSEL =================
+
+        // Variáveis globais para o carrossel
+        let currentSlide = {
+            profissional: 0,
+            espaco: 0
+        };
+
+        const totalSlides = {
+            profissional: 6,
+            espaco: 6
+        };
+
+        // Função para alternar entre abas
+        function switchTab(tabName) {
+            // Remove classe active de todas as abas
+            document.querySelectorAll('.tab-button').forEach(btn => {
+                btn.classList.remove('active');
+                btn.classList.add('text-gray-300');
+            });
+
+            // Adiciona classe active na aba selecionada
+            const activeTab = document.getElementById(`tab-${tabName}`);
+            activeTab.classList.add('active');
+            activeTab.classList.remove('text-gray-300');
+
+            // Esconde todas as galerias
+            document.querySelectorAll('.galeria-container').forEach(container => {
+                container.classList.add('hidden');
+                container.classList.remove('active');
+            });
+
+            // Mostra a galeria selecionada
+            const activeGaleria = document.getElementById(`galeria-${tabName}`);
+            activeGaleria.classList.remove('hidden');
+            activeGaleria.classList.add('active');
+        }
+
+        // Função para abrir modal com foto em tamanho completo
+        function openImageModal(imageSrc, imageAlt) {
+            // Cria o modal se não existir
+            let modal = document.getElementById('image-modal');
+            if (!modal) {
+                modal = document.createElement('div');
+                modal.id = 'image-modal';
+                modal.className = 'fixed inset-0 bg-black bg-opacity-90 z-50 flex items-center justify-center p-4';
+                modal.innerHTML = `
+            <div class="relative max-w-4xl max-h-full">
+                <img id="modal-image" src="" alt="" class="max-w-full max-h-full object-contain rounded-lg">
+                <button onclick="closeImageModal()" class="absolute top-4 right-4 text-white text-2xl hover:text-gray-300 transition-colors">
+                    ✕
+                </button>
+            </div>
+        `;
+                document.body.appendChild(modal);
+
+                // Fecha o modal ao clicar fora da imagem
+                modal.addEventListener('click', function (e) {
+                    if (e.target === modal) {
+                        closeImageModal();
+                    }
+                });
+
+                // Fecha o modal com a tecla ESC
+                document.addEventListener('keydown', function (e) {
+                    if (e.key === 'Escape') {
+                        closeImageModal();
+                    }
+                });
+            }
+
+            // Atualiza a imagem do modal
+            const modalImage = document.getElementById('modal-image');
+            modalImage.src = imageSrc;
+            modalImage.alt = imageAlt;
+
+            // Mostra o modal
+            modal.style.display = 'flex';
+            document.body.style.overflow = 'hidden'; // Previne scroll da página
+        }
+
+        // Função para fechar o modal
+        function closeImageModal() {
+            const modal = document.getElementById('image-modal');
+            if (modal) {
+                modal.style.display = 'none';
+                document.body.style.overflow = ''; // Restaura scroll da página
+            }
+        }
+
+
+        // Inicialização principal
+        document.addEventListener('DOMContentLoaded', function () {
+            // Inicializar AOS customizado (substitui biblioteca)
+            initAOS();
+
+            // Inicializar ícones Lucide customizados
+            initLucideIcons();
+
+            // Inicializar outras funcionalidades
+            initAnimations();
+            initLazyLoading();
+            initCounters();
+            initSmoothScrolling();
+            initNavbarEffect();
+
+            // Event listener para o menu hambúrguer
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', toggleMobileMenu);
+            }
+
+            // Event listeners para fechar o menu mobile ao clicar nos links
+            const mobileMenuLinks = document.querySelectorAll('.mobile-menu-link');
+            mobileMenuLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (mobileMenu) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+
+            // Adicionar classe loaded ao body para indicar que tudo carregou
+            document.body.classList.add('loaded');
+        });
+
+        // Exportar funções para uso global
+        window.openWhatsApp = openWhatsApp;
+        window.toggleMobileMenu = toggleMobileMenu;
+        window.switchTab = switchTab;
+        window.openImageModal = openImageModal;
+        window.closeImageModal = closeImageModal;
+        window.toggleFaq = toggleFaq;
+    </script>
+</body>
+
+</html>
